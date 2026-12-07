@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+data/
+processed/
+models/
+models_saved/
+weatherAUS.csv
+model.pkl
+demo_data.json

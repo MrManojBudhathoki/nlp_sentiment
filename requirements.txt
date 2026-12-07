@@ -1,0 +1,10 @@
+torch>=2.2
+transformers>=4.40
+accelerate>=0.30
+scikit-learn>=1.4
+safetensors>=0.4
+sentencepiece>=0.2
+pandas>=2.0
+numpy>=1.26
+datasets>=2.19
+nltk>=3.8
